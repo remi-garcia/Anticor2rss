@@ -1,3 +1,5 @@
+Archivé maintenant qu'Anticor a un [flux RSS](https://www.anticor.org/rss)
+
 # Anticor2rss
 Génère un flux rss pour les articles d'[Anticor](https://www.anticor.org/articles/)
 
@@ -6,6 +8,6 @@ Génère un flux rss pour les articles d'[Anticor](https://www.anticor.org/artic
 $ ./anticor2rss.sh
 ```
 
-Flux rss disponible [ici](https://www.remigarcia.xyz/rss/anticor.rss) et mis à jour tous les jours à minuit.
+Flux rss disponible ici (lien retiré) et mis à jour tous les jours à minuit.
 
 [![Alt](https://validator.w3.org/feed/images/valid-rss-rogers.png "Valid RSS")](#)
